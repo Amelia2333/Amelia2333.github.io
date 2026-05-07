@@ -6,7 +6,7 @@
 <!-- ![Image]() -->
 
 
-Now I am a first year Ph.D student at the Department of Computer Science and Engineering in [SUSTech](https://www.sustech.edu.cn/), advised by Assistant Professor [Jin Zhang](https://faculty.sustech.edu.cn/zhangj4/) and Research Assistant Professor [Qianyi Huang](https://scholar.google.com/citations?user=AZAiLpkAAAAJ&hl=zh-CN&oi=ao). 
+Now I am a fourth-year Ph.D student in the Department of Computer Science and Engineering at [SUSTech](https://www.sustech.edu.cn/), advised by Associate Professor [Jin Zhang](https://faculty.sustech.edu.cn/zhangj4/) and Associate Professor [Qianyi Huang](https://scholar.google.com/citations?user=AZAiLpkAAAAJ&hl=zh-CN&oi=ao). 
 
 I received my MA.Eng degree and B.S. degree in the Department of Electrical and Electronic Engineering of SUSTech in 2022 and 2019, respectively.
 
