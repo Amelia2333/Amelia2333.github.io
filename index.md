@@ -15,6 +15,12 @@ I received my MA.Eng degree and B.S. degree in the Department of Electrical and 
 - Wireless Sensing and Networking: wireless sensing systems for health care and interaction.
   - Millimeter Wave Radar Sensing
   - Joint Communication and Radar Sensing
+ 
+## Presentation Slides
+-  A collection of my paper academic presentations.
+-  [SenSys'26 LaSen](https://github.com/Amelia2333/Amelia2333.github.io/blob/main/slides/SenSys'26-LaSen-slides.pdf)
+-  [IMWUT/Ubicomp'23 Sidense]()
+
 
 ## Contact
 Email: yangq2022@mail.sustech.edu.cn
