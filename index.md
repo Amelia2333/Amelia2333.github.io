@@ -19,7 +19,7 @@ I received my MA.Eng degree and B.S. degree in the Department of Electrical and 
 ## Presentation Slides
 -  A collection of my paper academic presentations.
 -  [SenSys'26 LaSen](https://github.com/Amelia2333/Amelia2333.github.io/blob/main/slides/SenSys'26-LaSen-slides.pdf)
--  [IMWUT/Ubicomp'23 Sidense]()
+-  [IMWUT/Ubicomp'23 Sidense](https://github.com/Amelia2333/Amelia2333.github.io/blob/main/slides/QianYang%20-%20Sidense%20Towards%20Simultaneous%20Millimeter-wave%20Communication%20and%20Sensing.pdf)
 
 
 ## Contact
