@@ -16,7 +16,7 @@ I received my MA.Eng degree and B.S. degree in the Department of Electrical and 
   - Millimeter Wave Radar Sensing
   - Joint Communication and Radar Sensing
 
-<h2> Paper and Slides </h2>
+<h2> Publications </h2>
 
 <p>
 <strong>LaSen: Low-Altitude Drone Sensing with 5G-NR Signals</strong>
