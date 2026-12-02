@@ -15,12 +15,35 @@ I received my MA.Eng degree and B.S. degree in the Department of Electrical and 
 - Wireless Sensing and Networking: wireless sensing systems for health care and interaction.
   - Millimeter Wave Radar Sensing
   - Joint Communication and Radar Sensing
- 
-## Presentation Slides
--  A collection of my paper academic presentations.
--  [SenSys'26 LaSen](https://github.com/Amelia2333/Amelia2333.github.io/raw/refs/heads/main/slides/SenSys'26-LaSen-slides.pdf)
--  [IMWUT/Ubicomp'23 Sidense](https://github.com/Amelia2333/Amelia2333.github.io/raw/refs/heads/main/slides/IMWUT'23-Sidense.pdf)
-<!-- <a href="https://github.com/username/username.github.io/raw/refs/heads/main/slides/Paper-A.pptx">Download PPTX</a> -->
+
+<h2> Paper and Slides </h2>
+
+<p>
+<strong>LaSen: Low-Altitude Drone Sensing with 5G-NR Signals</strong>
+<span style="color: #888;">(SenSys 2026)</span>
+<a href="https://doi.org/10.1145/3774906.3800504" target="_blank">[Paper]</a>
+<a href="./slides/SenSys2026-LaSen-slides.pdf" download>[Slides]</a>
+</p>
+
+<p>
+<strong>Sidense: Side-lobe Can Know More: Towards Simultaneous Communication and Sensing for mmWave</strong>
+<span style="color: #888;">(UbiComp 2023)</span>
+<a href="https://doi.org/10.1145/3569498" target="_blank">[Paper]</a>
+<a href="./slides/IMWUT2023-Sidense-Slides.pdf" download>[Slides]</a>
+</p>
+
+
+<!-- <div style="margin-bottom: 20px;">
+<strong>LaSen: Low-Altitude Drone Sensing with 5G-NR Signals</strong>
+<div style="color: #888; margin-top: 4px;">
+ACM IMWUT/Ubicomp 2023
+</div>
+<div style="margin-top: 6px;">
+<a href="./slides/SenSys%2726-LaSen-slides.pdf" target="_blank">[Download PDF]</a>
+<a href="./slides/SenSys%2726-LaSen-slides.pdf" download>[Download Slides]</a>
+</div>
+</div> -->
+
 
 
 ## Contact
